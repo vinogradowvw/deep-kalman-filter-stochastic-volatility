@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded datasets
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Fitted models and their forecasts (experiments/*.ipynb, evaluation.save_model)
+models/**
+!models/**/
+!models/**/.gitkeep
+
+# LaTeX source and figures of the report; the built report is REPORT.pdf
+/report/
+
+# Experiments that are not part of the report
+/backlog/
+
+# Editor and agent settings
+.vscode/
+.idea/
+.claude/

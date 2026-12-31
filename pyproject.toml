@@ -1,0 +1,31 @@
+[project]
+name = "deep-kalman-filter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Grigorii Vinogradov", email = "vinogradov.gr.s@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "probabilisticnn>=0.3.0",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+    "torch>=2.15.0",
+    "yfinance>=1.8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = ["deep_kalman_filter", "data", "evaluation"]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
